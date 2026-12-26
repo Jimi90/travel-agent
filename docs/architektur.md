@@ -9,7 +9,7 @@
 | KI | Claude über das offizielle SDK, strukturierte Ausgaben | Jede Antwort ist ein geprüftes Objekt, nie freier Text. Kosten je Aufruf gezählt, Kostenbremse. |
 | Wetter | Open-Meteo | Gratis, ohne Schlüssel: Prognose (stündlich), Klima-Archiv, Ortssuche. |
 | Oberfläche | Vanilla-JS, eine Seite, kein Build | iPhone zuerst, Hell/Dunkel. |
-| Betrieb | Docker, GitHub Actions (Tests, dann Image), Updater, Tailscale Funnel | Wie Hörwerk. |
+| Betrieb | Docker, GitHub Actions (Tests, dann Image), Updater, Tailscale Serve (nur Tailnet, kein Funnel) | Wie Hörwerk. |
 
 ## Ordner
 

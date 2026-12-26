@@ -4,6 +4,5 @@
     "${TS_CERT_DOMAIN}:443": {
       "Handlers": { "/": { "Proxy": "http://kompass:8000" } }
     }
-  },
-  "AllowFunnel": { "${TS_CERT_DOMAIN}:443": true }
+  }
 }

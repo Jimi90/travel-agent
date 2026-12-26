@@ -2,8 +2,8 @@
 
 Autonomer Reise-Assistent «Kompass» für James und seine Freundin: plant Reisen aus beiden Profilen und passt den Plan
 unterwegs selbständig an (Wetter, Ausfälle). Repo `travel-agent`, Image `ghcr.io/jimi90/travel-agent`. Läuft wie Hörwerk
-(`jimi90/hoerwerk`) als Docker-Container auf dem Ugreen DXP4800 Plus (UGOS, 8 GB RAM, nur CPU), Zugriff nur über
-Tailscale Funnel (`https://kompass.<tailnet>.ts.net`, Container `kompass` + `kompass-tailscale`). Besitzer: James (Schweiz).
+(`jimi90/hoerwerk`) als Docker-Container auf dem Ugreen DXP4800 Plus (UGOS, 8 GB RAM, nur CPU), Zugriff nur im Tailnet über
+Tailscale Serve (kein Funnel; nie `AllowFunnel` eintragen, Test `tests/test_zugang_vpn.py`; `https://kompass.<tailnet>.ts.net`, Container `kompass` + `kompass-tailscale`). Besitzer: James (Schweiz).
 
 ## Zusammenarbeit
 - Sprache: Deutsch, Schweizer Rechtschreibung (kein ß, «ss»). Oberfläche Deutsch. Bezeichner im Code englisch.

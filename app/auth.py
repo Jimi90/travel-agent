@@ -1,4 +1,4 @@
-"""Anmeldung für Kompass – gebaut für den Betrieb im offenen Internet (Tailscale Funnel).
+"""Anmeldung für Kompass – gebaut streng wie für das offene Internet, heute nur im Tailnet erreichbar.
 
 Schutzschichten:
 - Ohne starkes Passwort (APP_PASSWORD, mind. 16 Zeichen) startet die App gesperrt («fail closed»).

@@ -2,7 +2,7 @@
 
 Autonomer Reise-Assistent für zwei Personen: plant Reisen aus beiden Profilen und passt den Plan unterwegs selbständig
 an – bei Regen wird der Tag umgestellt, fällt eine Fähre aus, verlängert Kompass die Unterkunft und schiebt alle
-Folgetage nach hinten. Läuft wie Hörwerk als Docker-Container auf dem NAS, erreichbar über Tailscale Funnel.
+Folgetage nach hinten. Läuft wie Hörwerk als Docker-Container auf dem NAS, erreichbar nur über Tailscale (VPN).
 
 Details: [docs/architektur.md](docs/architektur.md).
 
@@ -19,4 +19,4 @@ python -m unittest -v
 2. `einstellungen.env` (aus `einstellungen.env.beispiel`: Passwort ≥ 16 Zeichen, optional Claude-Schlüssel) und
    `tailscale.env` (aus `tailscale.env.beispiel`, eigener Tailscale-Schlüssel) daneben legen.
 3. UGOS → Docker → Projekt → Erstellen, Pfad `docker/kompass` wählen, starten.
-4. Aufrufen: `https://kompass.<dein-tailnet>.ts.net`
+4. Auf dem iPhone/PC Tailscale einschalten, dann aufrufen: `https://kompass.<dein-tailnet>.ts.net`

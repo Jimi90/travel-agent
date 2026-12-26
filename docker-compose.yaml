@@ -1,6 +1,7 @@
 name: kompass
 
-# Kompass ist NUR über Tailscale Funnel erreichbar: https://kompass.<dein-tailnet>.ts.net
+# Kompass ist NUR im eigenen Tailnet erreichbar (Tailscale Serve, kein Funnel): https://kompass.<dein-tailnet>.ts.net
+# Jedes Gerät braucht dafür eingeschaltetes Tailscale.
 # Am NAS wird kein Port geöffnet. Der kleine Tailscale-Container nimmt die verschlüsselten
 # Anfragen entgegen und reicht sie an die App weiter. Die App verlangt immer ein Passwort.
 
@@ -33,6 +34,6 @@ services:
       TZ: Europe/Zurich
     volumes:
       - ./tailscale:/var/lib/tailscale                          # Anmeldung bei Tailscale bleibt erhalten
-      - ./tailscale-serve.json:/config/tailscale-serve.json:ro  # Funnel-Einstellung
+      - ./tailscale-serve.json:/config/tailscale-serve.json:ro  # Serve-Einstellung (kein Funnel)
     depends_on:
       - kompass
